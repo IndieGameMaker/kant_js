@@ -74,4 +74,20 @@ if (score2 >= 90) {
 } else {
   grade = "C";
 }
-console.log(grade);
+console.log(`${score2}점은 ${grade}등급`); // ()점은 ()등급
+
+// switch
+console.clear();
+const day = "화";
+
+switch (day) {
+  case "토":
+  case "일":
+    console.log("주말");
+    break;
+  default:
+    console.log("평일");
+}
+
+// 삼항 연산자
+console.clear();
