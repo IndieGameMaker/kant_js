@@ -137,7 +137,44 @@ let months = 0;
 
 while (amount < 10000) {
   amount = amount * 1.1;
-  months++;
+  //months++;
+
+  if (++months === 12) break;
 }
 
 console.log(`${months}개월 뒤에 ${Math.round(amount)}원이 됩니다.`);
+
+// 배열에서 값을 하나씩
+const fruits = ["사과", "바나나", "귤"];
+for (const fruit of fruits) {
+  console.log(fruit);
+}
+
+const score3 = [72, 95, 88, 64, 91];
+let sum = 0;
+let max = score3[0]; // 72
+
+for (const s of score3) {
+  sum += s; // sum = sum + s;
+  if (s > max) max = s;
+}
+console.log(`평균 ${sum / score3.length}, 최고 ${max}`);
+// 평균 (), 최고 ()
+
+console.clear();
+// break, continue
+for (let i = 0; i < 10; i++) {
+  if (i % 2 === 0) continue; // 짝수는 건너뛴다.
+  if (i > 7) break;
+
+  console.log(i);
+}
+
+// 구구단 for 2번 반복 1단 ~ 9단
+for (let dan = 1; dan < 10; dan++) {
+  let line = "";
+  for (let n = 1; n <= 9; n++) {
+    line += `${dan}x${n}=${dan * n}  `;
+  }
+  console.log(line);
+}
