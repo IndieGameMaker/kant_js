@@ -91,3 +91,53 @@ switch (day) {
 
 // 삼항 연산자
 console.clear();
+
+const age2 = 21;
+
+const label = age2 >= 20 ? "성인" : "미성년";
+console.log(label);
+
+// 논리 연산자
+const isMember = true,
+  hasCoupon = false;
+
+console.log(isMember && hasCoupon); // AND false
+console.log(isMember || hasCoupon); // OR true
+console.log(!isMember); // NOT false
+
+// 반복문
+/**
+for (초기시작값; 종료조건; 증감){
+    // 반복 로직
+}
+*/
+
+let a = 1;
+// a++; // a = a + 1;
+// ++a; // a = a + 1;
+console.log(a++); // 1
+console.log(a); // 2
+
+let b = 1;
+console.log(++b); // 2
+console.log(--b); // 1
+
+// a--; // a = a - 1;
+// --a; // a = a - 1;
+
+// i : 0, 1, 2, 3, 4
+// 5회 반복
+for (let i = 0; i < 5; i++) {
+  console.log(`${i + 1} 번째 반복`);
+}
+
+// while (조건)  <= 조건이 true 인 동안 계속 반복
+let amount = 1000;
+let months = 0;
+
+while (amount < 10000) {
+  amount = amount * 1.1;
+  months++;
+}
+
+console.log(`${months}개월 뒤에 ${Math.round(amount)}원이 됩니다.`);
