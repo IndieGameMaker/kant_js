@@ -31,6 +31,7 @@ function getWeatherData() {
         console.log(b);
         console.log(c);
     }
+
 }
 
 getWeatherData();
@@ -134,5 +135,41 @@ const user = {
     skills: ["HTML", "Javascript", "DB"]
 };
 
-console.log(user);
+// 객체(object) -> JSON 문자열 변경  : stringity
+const jsonStr = JSON.stringify(user);
+console.log(jsonStr);
+
+// JSON 문자열을 => 객체(object) : parse
+const backObj = JSON.parse(jsonStr);
+console.log(backObj.name, backObj.age, backObj.skills[1]);
+
+return;
+
+console.log(user.name, user.age, user.skills[0]);
+
+// 없는 키 추가
+user.email = "myleje@aaa.com";  // 추가
+user.age = 28;                  // 수정
+delete user.email;              // 삭제
+
+user.skills.push("TS");         // 객체의 배열속성에 추가
+
+console.log(user.skills);
+
+const products = [
+    { name: "키보드", price: 3000, stock: 3 },
+    { name: "마우스", price: 5000, stock: 0 },
+    { name: "모니터", price: 12000, stock: 10 },
+];
+
+let total = 0;
+const soldOut = [];
+
+for (const p of products) {
+    total += p.price * p.stock;
+    if (p.stock === 0) soldOut.push(p.name);
+}
+
+console.log(`재고 금액 합계: ${total.toLocaleString()}원`);
+console.log(`품절 상품 : ${soldOut}`);
 
