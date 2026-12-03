@@ -66,8 +66,18 @@ console.log("화살표 함수: ", mul(5, 5));
 // 기본값 
 console.clear();
 
-function login(userId) {
+function loginWithId(userId = "방문자") {
     console.log(userId, " 로그인 성공했습니다.");
 }
 
-login("zack");
+loginWithId("zack");
+loginWithId();
+
+function divide(a, b) {
+    if (b === 0) return null;
+    return a / b;
+}
+
+// 널 병합 연산자 ??
+// () ?? ()  왼쪽이 null 이면 오른쪽을 반환
+console.log(divide(10, 0) ?? "0으로 나눌수 없습니다.");
