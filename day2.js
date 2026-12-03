@@ -118,3 +118,4 @@ console.log(fruits.length, fruits[2], fruits.at(-1))
 // indexOf("검색할값") 없는 경우 -1 이 리턴
 console.log(fruits.indexOf("사과"));
 console.log(fruits.indexOf("망고"));
+console.log(fruits.includes("포도"));
