@@ -135,11 +135,11 @@ const user = {
     skills: ["HTML", "Javascript", "DB"]
 };
 
-// 객체(object) -> JSON 문자열 변경  : stringity
+// 객체(object) -> JSON 문자열 변경  : stringity (직렬화 Serialize)
 const jsonStr = JSON.stringify(user);
 console.log(jsonStr);
 
-// JSON 문자열을 => 객체(object) : parse
+// JSON 문자열을 => 객체(object) : parse (역직렬화 Deserialize)
 const backObj = JSON.parse(jsonStr);
 console.log(backObj.name, backObj.age, backObj.skills[1]);
 
