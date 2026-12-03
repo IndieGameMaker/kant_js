@@ -88,11 +88,33 @@ console.log(divide(10, 0) ?? "0으로 나눌수 없습니다.");
 console.clear();
 
 function repeat(time, action) {
-
+    for (let i = 0; i < time; i++) {
+        action(i);
+    }
 }
+
+// repeat(5, 함수)
+repeat(5, (n) => console.log(`${n}번째 실행`));
 
 function actionFunc(n) {
     console.log(`${n}번째 실행`);
 }
 
-actionFunc(10);
+// repeat(10, actionFunc);
+// actionFunc(10);
+
+// ============================================
+// 배열
+console.clear();
+
+const fruits = ["사과", "바나나"];
+console.log(fruits);
+
+fruits.push("포도"); // Array 에 마지막에 추가
+console.log(fruits);
+fruits.unshift("딸기"); // Array 맨 앞에 추가
+console.log(fruits);
+console.log(fruits.length, fruits[2], fruits.at(-1))
+// indexOf("검색할값") 없는 경우 -1 이 리턴
+console.log(fruits.indexOf("사과"));
+console.log(fruits.indexOf("망고"));
