@@ -118,4 +118,21 @@ console.log(fruits.length, fruits[2], fruits.at(-1))
 // indexOf("검색할값") 없는 경우 -1 이 리턴
 console.log(fruits.indexOf("사과"));
 console.log(fruits.indexOf("망고"));
-console.log(fruits.includes("포도"));
+console.log(fruits.includes("망고"));
+
+// slice(from, to) : 특정 영역을 짤라서 새로운 배열(from, to-1)로 반환
+const copyArray = fruits.slice(1, 3);
+console.log(copyArray);
+
+// =======================================
+// 객체 
+console.clear();
+
+const user = {
+    name: "이재현",
+    age: 30,
+    skills: ["HTML", "Javascript", "DB"]
+};
+
+console.log(user);
+
