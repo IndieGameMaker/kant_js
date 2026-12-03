@@ -95,4 +95,4 @@ function actionFunc(n) {
     console.log(`${n}번째 실행`);
 }
 
-console.log(actionFunc(10));
+actionFunc(10);
