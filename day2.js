@@ -81,3 +81,18 @@ function divide(a, b) {
 // 널 병합 연산자 ??
 // () ?? ()  왼쪽이 null 이면 오른쪽을 반환
 console.log(divide(10, 0) ?? "0으로 나눌수 없습니다.");
+
+// =======================================================
+// 콜백 함수 (Callback Function)
+// 함수을 파라메터로 전달
+console.clear();
+
+function repeat(time, action) {
+
+}
+
+function actionFunc(n) {
+    console.log(`${n}번째 실행`);
+}
+
+console.log(actionFunc(10));
