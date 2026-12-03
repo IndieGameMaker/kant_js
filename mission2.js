@@ -1,6 +1,29 @@
+// STEP 1
 const name = "이수영";
 const ageText = "17";
 const course = "수영기초";
 const day = "토";
 const isMember = true;
 const hasCoupon = true;
+
+// 회원: 이수영 / 나이: 17세 / 강좌: 수영기초 (토요일)
+console.log(`회원: ${name} / 나이: ${ageText}세 / 강좌: ${course} (${day}요일)`);
+
+/**
+ * #### 2단계. 나이 구분과 기본 요금
+
+- `Number(ageText)`를 `age`에 담고 두 변수의 `typeof`를 출력하세요.
+- `if / else if / else`로 `ageGroup`과 `baseFee`를 정하고 출력하세요.
+- `ageText`를 `"30"`, `"70"`으로 바꿔 성인 60,000원과 경로 30,000원을 확인한 후 반드시 `"17"`로 되돌리세요.
+
+**예상 출력**
+
+```
+회원: 이수영 / 나이: 17세 / 강좌: 수영기초 (토요일)
+string number
+구분: 청소년 / 기본 요금: 40000원
+```
+ */
+// STEP2
+const age = Number(ageText);
+console.log(typeof ageText, typeof age);
