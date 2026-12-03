@@ -27,3 +27,18 @@ string number
 // STEP2
 const age = Number(ageText);
 console.log(typeof ageText, typeof age);
+
+// 기본 가격
+let baseFee = 40000;
+let ageGroup = "성인";
+
+if (age >= 65) {
+    ageGroup = "경로";
+    baseFee = 30000;
+} else if (age >= 20) {
+    ageGroup = "성인";
+    baseFee = 60000;
+} else {
+    ageGroup = "청소년";
+    baseFee = 40000;
+}
