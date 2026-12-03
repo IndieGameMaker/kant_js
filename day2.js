@@ -11,6 +11,10 @@ console.log(bb); // ReferenceError
 getData();
 function getData() { console.log("Data..."); }
 
+// 4. Arrow Function : Hoisting 불가
+const login = () => { console.log("로그인 성공"); };
+login();
+
 // 함수 Function
 
 /** 
@@ -41,3 +45,29 @@ function add(a, b) {
 let result = add(10, 20);
 console.log(result);
 
+console.log(add(5, 2));
+
+// =============================================
+// 함수 표현식 
+console.clear();
+const sub = function (a, b) {
+    return a - b;
+};
+
+console.log("뺄셈 연산 : 함수표현식", sub(10, 5));
+
+// 화살표 함수 (Arrow Function)
+console.clear();
+
+const mul = (a, b) => a * b;
+console.log("화살표 함수: ", mul(5, 5));
+
+
+// 기본값 
+console.clear();
+
+function login(userId) {
+    console.log(userId, " 로그인 성공했습니다.");
+}
+
+login("zack");
