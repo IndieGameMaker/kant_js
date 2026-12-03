@@ -42,3 +42,26 @@ if (age >= 65) {
     ageGroup = "청소년";
     baseFee = 40000;
 }
+// 구분: 청소년 / 기본 요금: 40000원
+console.log(`구분: ${ageGroup} / 기본 요금: ${baseFee}원`);
+
+// STEP 3
+// 수영기초 주말반 · 회원 → 월 수강료 35500원
+let fee = 0;
+let isWeekend = "평일";
+
+switch (day) {
+    case "토":
+    case "일":
+        fee = (baseFee + 5000) - (isMember ? (baseFee + 5000) * 0.1 : 0);
+        isWeekend = "주말";
+        break;
+    default:
+        fee = baseFee - (isMember ? baseFee * 0.1 : 0);
+        isWeekend = "평일";
+}
+// 할인 쿠폰 적용
+fee -= (isMember && hasCoupon) ? 5000 : 0;
+// 수영기초 주말반 · 회원 → 월 수강료 35500원
+console.log(`${course} ${isWeekend}반 · ${isMember ? "회원" : "비회원"} → 월 수강료 ${fee}원`);
+
