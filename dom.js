@@ -15,3 +15,12 @@ console.log(items[1].classList.contains("active"));
 const box = document.querySelector("#box");
 // box.textContent = "<b>굵게</b>";
 box.innerHTML = "<b><u>굵게</u></b>";
+
+// DOM Element 추가
+const menu = document.querySelector(".menu");
+const li = document.createElement("li");
+li.className = "item";
+li.textContent = "블로그";
+menu.append(li);
+
+// <li class="item">블로그</li>
