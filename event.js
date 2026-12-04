@@ -1,0 +1,9 @@
+// DOM Element 추출
+const like = document.querySelector("#like");
+const count = document.querySelector("#count");
+
+// 좋아요 누적 변수
+let likes = 0;
+
+// 버튼 클릭 이벤트 선언
+like.addEventListener("click", (event) => {});
