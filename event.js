@@ -12,3 +12,11 @@ like.addEventListener("click", (event) => {
   count.textContent = likes;
   console.log(event.type, event.target.id);
 });
+
+// 텍스트 변경 이벤트 선언
+const memo = document.querySelector("#memo");
+const len = document.querySelector("#len");
+
+memo.addEventListener("input", (e) => {
+  len.textContent = `${e.target.value.length}/50`;
+});
