@@ -20,3 +20,6 @@ const len = document.querySelector("#len");
 memo.addEventListener("input", (e) => {
   len.textContent = `${e.target.value.length}/50`;
 });
+
+// 새로고침 막기
+const signup = document.querySelector("#signup");
