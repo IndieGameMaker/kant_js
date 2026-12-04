@@ -23,3 +23,14 @@ memo.addEventListener("input", (e) => {
 
 // 새로고침 막기
 const signup = document.querySelector("#signup");
+const msg = document.querySelector("#msg");
+
+signup.addEventListener("submit", (event) => {
+  event.preventDefault(); // 새로고침 막기
+  // Object.fromEntiries [키, 값] 객체로 생성
+  const data = Object.fromEntries(new FormData(signup));
+  msg.textContent = `${data.nickname}님 환영합니다!`;
+
+  // 폼 태그 초기화
+  signup.reset();
+});
