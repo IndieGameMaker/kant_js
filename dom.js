@@ -21,6 +21,7 @@ const menu = document.querySelector(".menu");
 const li = document.createElement("li");
 li.className = "item";
 li.textContent = "블로그";
-menu.append(li);
+menu.append(li); // 맨 뒤에 추가
+items[2].remove(); // 삭제
 
 // <li class="item">블로그</li>
